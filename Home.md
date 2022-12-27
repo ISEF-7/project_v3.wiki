@@ -4,3 +4,5 @@ https://www.amazon.com/Quimat-Plastic-Single-Double-Reduction/dp/B06XCG24HZ/ref=
 
 
 https://www.lowes.com/pd/IMPERIAL-16-in-x-36-in-Galvanized-Steel-Joist-Lining/3134385
+
+https://www.amazon.com/Feetech-Analog-Degree-Continuous-Rotation/dp/B07FVQBNTD/ref=sr_1_2?crid=1N51M05ZPK6KL&keywords=servo+wheels&qid=1672166581&sprefix=servowheels%2Caps%2C126&sr=8-2
